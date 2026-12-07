@@ -1,0 +1,7 @@
+{
+  "package": "openttd-trainer",
+  "target": "OpenTTD",
+  "version": "v2.6.6",
+  "arch": "x86_64",
+  "salt": "5467fc"
+}
