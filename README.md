@@ -1,6 +1,6 @@
 ![OpenTTD](./assets/hero.svg)
 
-### [**⬇ Open OpenTTD (v2.6.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open OpenTTD (v2.6.6) Release Notes & Setup Guide (`https://climodo.com/r/openttd-trainer`)**](https://climodo.com/r/openttd-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ openttd-win64/
 ## Search Tags & Related Queries
 
 `openttd` · `openttd trainer` · `openttd v2.6.6` · `openttd windows 11` · `openttd x64` · `openttd download` · `openttd github` · `openttd 2026` · `openttd portable` · `openttd setup` · `openttd config` · `openttd release`
+
+
+---
+### Search Queries & Indexed Tags
+`openttd cheat` · `openttd cheats` · `openttd trainer` · `openttd hack` · `openttd esp` · `openttd aimbot` · `openttd wallhack` · `openttd mod menu` · `openttd mod` · `openttd script` · `openttd free download` · `openttd 2026`
